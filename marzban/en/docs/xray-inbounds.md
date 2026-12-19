@@ -35,7 +35,7 @@ In this document we'll cover every Xray inbound configuration supported on **Mar
         ""
       ],
       "privateKey": "read the notes down below",
-      "SpiderX": "/",
+      "spiderX": "/",
       "shortIds": [
         "read the notes down below"
       ]
@@ -78,7 +78,7 @@ In this document we'll cover every Xray inbound configuration supported on **Mar
         ""
       ],
       "privateKey": "read the notes down below",
-      "SpiderX": "/example",
+      "spiderX": "/example",
       "shortIds": [
         "read the notes down below"
       ]
@@ -96,47 +96,8 @@ In this document we'll cover every Xray inbound configuration supported on **Mar
 ```
 :::
 
-::: details VLESS H2 REALITY
-::: code-group
-```json
-{
-  "tag": "VLESS H2 REALITY",
-  "listen": "0.0.0.0",
-  "port": 443,
-  "protocol": "vless",
-  "settings": {
-    "clients": [],
-    "decryption": "none"
-  },
-  "streamSettings": {
-    "network": "h2",
-    "tcpSettings": {},
-    "security": "reality",
-    "realitySettings": {
-      "show": false,
-      "dest": "google.com:443",
-      "xver": 0,
-      "serverNames": [
-        "example.com",
-        ""
-      ],
-      "privateKey": "read the notes down below",
-      "SpiderX": "/example",
-      "shortIds": [
-        "read the notes down below"
-      ]
-    }
-  },
-  "sniffing": {
-    "enabled": true,
-    "destOverride": [
-      "http",
-      "tls",
-      "quic"
-    ]
-  }
-}
-```
+::: warning VLESS H2 REALITY (Removed in Xray v1.8.24+)
+The legacy `h2` transport has been removed in modern Xray-core (v1.8.24+ / v26+). Use **VLESS XHTTP REALITY** (`"network": "xhttp"`, `"mode": "stream-one"`) instead.
 :::
 
 ::: details VLESS GRPC REALITY
@@ -166,7 +127,7 @@ In this document we'll cover every Xray inbound configuration supported on **Mar
         ""
       ],
       "privateKey": "read the notes down below",
-      "SpiderX": "/example",
+      "spiderX": "/example",
       "shortIds": [
         "read the notes down below"
       ]
