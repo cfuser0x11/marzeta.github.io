@@ -1,49 +1,46 @@
 ---
-# https://vitepress.dev/reference/default-theme-home-page
 layout: home
 
-title: Unified Censorship Resistant Solution
+title: Unified Proxy Management & Anti-Censorship Platform
 
 hero:
-  name: "Marzban"
-  text: Unified Censorship Resistant Solution
-  tagline: Simple, powerful, and scalable solution you've always wanted.
+  name: "Marzeta"
+  text: Unified Proxy Management & Anti-Censorship Platform
+  tagline: Built on Marzban with a Modular Plugin Engine, Marzeta Control Center, and Xray v26+ support.
   image:
-    src: /images/logo-dark.png
-    alt: Vite
+    src: /images/marzeta-logo.svg
+    alt: Marzeta
   actions:
     - theme: brand
       text: Get started
       link: './docs/introduction'
     - theme: alt
-      text: Examples
-      link: './examples/issue-ssl-certificate'
+      text: Control Center
+      link: './docs/marzeta-control-center'
 
 features:
-  - icon: 💎
-    title: Powerful Web UI
-    details: Simple and beautiful without any unnecessary complexities
+  - icon: 🎛️
+    title: Marzeta Control Center
+    details: Unified web settings for Subscriptions, Telegram, Webhooks, Xray Anti-Censorship, and Security
+  - icon: 🧩
+    title: Modular Plugin Engine
+    details: Three-tier plugin system (Theme, Module, Core) with auto-generated UI forms and FastAPI routers
+  - icon: 🛡️
+    title: Xray v26+ Anti-Censorship
+    details: Hysteria2, Fragment, Noise, ECH, Finalmask / Sudoku, and TLS certificate pinning
+  - icon: 🎨
+    title: Subscription Themes
+    details: Built-in landing page themes including classic, modern_dark, minimal_glass, and aurora_nord
   - icon: 🚀
-    title: Fully REST API
-    details: Ready-to-use integrable API to be used everywhere
+    title: Full REST API
+    details: Ready-to-use FastAPI backend with Swagger UI and ReDoc documentation
   - icon: 🌐
-    title: Scalable
-    details: Scale up your distributed infrastructure on different locations
-  - icon: ⚙️
-    title: Flexible
-    details: Marzban can be configured with various strategies
-  - icon: ⚡️
-    title: Modern Technology
-    details: Supports most modern protocols and compatible with many clients
+    title: Scalable Nodes
+    details: Scale your distributed infrastructure across multiple regions with Marzeta Node
   - icon: 🤖
-    title: Telegram Bot
-    details: An integrated Telegram Bot to manage and receive notifications
-  - icon: 👥
-    title: Multi-admin Support
-    details: It is possible to manage users by several managers
-  - icon: 🙋‍♂️
-    title: Active Community
-    details: Marzban is being maintained by a professional and active community
-
+    title: Telegram Bot & CLI
+    details: Manage users, nodes, and notifications directly from Telegram or CLI
+  - icon: ⚡️
+    title: Modern Stack
+    details: Powered by Python 3.12, FastAPI, SQLAlchemy, React 18, Chakra UI, and Xray-core
 ---
-

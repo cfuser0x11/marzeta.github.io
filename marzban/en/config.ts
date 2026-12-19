@@ -20,11 +20,13 @@ export const config = {
     {
       text: 'Documentation',
       items: [
+        { text: 'Marzeta Control Center', link: '/en/docs/marzeta-control-center' },
+        { text: 'Plugin System', link: '/en/docs/plugins' },
         { text: 'Xray Inbounds', link: '/en/docs/xray-inbounds' },
         { text: 'Core Settings', link: '/en/docs/core-settings' },
         { text: 'Host settings', link: '/en/docs/host-settings' },
         { text: 'Subscriptions', link: '/en/docs/subscription' },
-        { text: 'Marzban node ✨', link: '/en/docs/marzban-node' },
+        { text: 'Marzeta Node ✨', link: '/en/docs/marzban-node' },
         { text: 'Telegram bot', link: '/en/docs/telegram-bot' },
         { text: 'Marzban script', link: '/en/docs/marzban-script' },
         { text: 'CLI', link: '/en/docs/marzban-cli' },

@@ -5,20 +5,20 @@ import russianThemeConfig from '../ru/config'
 
 type ThemeConfig = LocaleSpecificConfig<DefaultTheme.Config> & { label: string; link?: string }
 
-export const BASE = '/marzban'
+export const BASE = '/marzeta.github.io/'
 
 const persianLang: ThemeConfig = {
   label: 'فارسی',
   lang: 'fa',
   dir: 'rtl',
-  title: 'مرزبان',
+  title: 'Marzeta',
   description: '',
   link: '/',
   themeConfig: persianThemeConfig,
 }
 
 const englishLang: ThemeConfig = {
-  title: 'Marzban',
+  title: 'Marzeta',
   description: '',
   label: 'English',
   lang: 'en',
@@ -27,7 +27,7 @@ const englishLang: ThemeConfig = {
 }
 
 const russianLang: ThemeConfig = {
-  title: 'Marzban',
+  title: 'Marzeta',
   description: '',
   label: 'Русский',
   lang: 'ru',
@@ -37,29 +37,28 @@ const russianLang: ThemeConfig = {
 
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
-  title: 'Marzban',
-  description: 'Unified Censorship Resistant Solution',
+  title: 'Marzeta',
+  description: 'Unified Proxy Management & Anti-Censorship Platform',
   base: BASE,
   cleanUrls: true,
-  lang: 'fa',
+  lang: 'en',
   locales: {
-    // root: englishLang,
+    en: { ...englishLang, link: '/en/' },
+    ru: { ...russianLang, link: '/ru/' },
     fa: {
       ...persianLang,
       link: '/fa/',
     },
-    en: { ...englishLang, link: '/en/' },
-    ru: { ...russianLang, link: '/ru/' },
   },
   themeConfig: {
     i18nRouting: true,
-    logo: '/images/logo-dark.png',
-    socialLinks: [{ icon: 'github', link: 'https://github.com/gozargah/marzban' }],
+    logo: '/images/marzeta-logo.svg',
+    socialLinks: [{ icon: 'github', link: 'https://github.com/cfuser0x11/marzeta' }],
     search: {
       provider: 'local',
     },
   },
   sitemap: {
-    hostname: 'https://gozargah.github.io',
+    hostname: 'https://cfuser0x11.github.io/marzeta.github.io',
   },
 })

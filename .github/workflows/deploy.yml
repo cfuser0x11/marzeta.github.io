@@ -20,19 +20,15 @@ jobs:
           fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
-          node-version: 16
+          node-version: 20
           cache: npm
       - run: npm ci
       - name: Build
         run: npm run marzban:build
-      - uses: actions/configure-pages@v2
-      - name: Copy files to /marzban path
-        run: |
-          mkdir -p dist/marzban
-          cp -r marzban/.vitepress/dist/* dist/marzban
+      - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: dist
+          path: marzban/.vitepress/dist
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4

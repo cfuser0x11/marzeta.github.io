@@ -22,11 +22,13 @@ export const config: DefaultTheme.Config = {
     {
       text: 'مستندات',
       items: [
+        { text: 'مرکز کنترل Marzeta', link: '/fa/docs/marzeta-control-center' },
+        { text: 'سیستم افزونه‌ها', link: '/fa/docs/plugins' },
         { text: 'اینباندهای Xray', link: '/fa/docs/xray-inbounds' },
         { text: 'تنظیمات Core', link: '/fa/docs/core-settings' },
         { text: 'تنظیمات هاست', link: '/fa/docs/host-settings' },
         { text: 'سابسکریپشن', link: '/fa/docs/subscription' },
-        { text: 'مرزبان نود ✨', link: '/fa/docs/marzban-node' },
+        { text: 'نود Marzeta ✨', link: '/fa/docs/marzban-node' },
         { text: 'ربات تلگرام', link: '/fa/docs/telegram-bot' },
         { text: 'اسکریپت مرزبان', link: '/fa/docs/marzban-script' },
         { text: 'خط فرمان (CLI)', link: '/fa/docs/marzban-cli' },

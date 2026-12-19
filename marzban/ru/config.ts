@@ -20,10 +20,12 @@ export const config = {
     {
       text: 'Документация',
       items: [
+        { text: 'Центр управления Marzeta', link: '/ru/docs/marzeta-control-center' },
+        { text: 'Система плагинов', link: '/ru/docs/plugins' },
         { text: 'Xray входящих', link: '/ru/docs/xray-inbounds' },
         { text: 'Настройки хоста', link: '/ru/docs/host-settings' },
         { text: 'Подписки', link: '/ru/docs/subscription' },
-        { text: 'Узел Marzban ✨', link: '/ru/docs/marzban-node' },
+        { text: 'Узел Marzeta ✨', link: '/ru/docs/marzban-node' },
         { text: 'Telegram-бот', link: '/ru/docs/telegram-bot' },
         { text: 'Marzban Scrips', link: '/ru/docs/marzban-script' },
         { text: 'CLI', link: '/ru/docs/marzban-cli' },
