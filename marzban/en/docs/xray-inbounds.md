@@ -4,7 +4,7 @@ title: Xray Inbounds
 
 # Xray Inbounds
 
-In this document we'll try to add every Xray inbound that you can use on Marzban.
+In this document we'll cover every Xray inbound configuration supported on **Marzeta** (powered by Xray-core v26+).
 
 ## Reality
 
@@ -1955,6 +1955,56 @@ openssl rand -hex 8
 }
 ```
 :::
+
+## Hysteria2 (Xray v26+)
+
+::: details Hysteria2 TLS
+::: code-group
+```json
+{
+  "tag": "HYSTERIA2",
+  "listen": "0.0.0.0",
+  "port": 443,
+  "protocol": "hysteria",
+  "settings": {
+    "version": 2,
+    "clients": []
+  },
+  "streamSettings": {
+    "network": "hysteria",
+    "hysteriaSettings": {
+      "version": 2
+    },
+    "security": "tls",
+    "tlsSettings": {
+      "alpn": [
+        "h3"
+      ],
+      "certificates": [
+        {
+          "certificateFile": "/var/lib/marzban/certs/fullchain.pem",
+          "keyFile": "/var/lib/marzban/certs/key.pem"
+        }
+      ]
+    }
+  }
+}
+```
+:::
+
+::: tip Tip
+Marzeta automatically maps `"protocol": "hysteria"` in `xray_config.json` to `hysteria2` user proxies and subscription outputs.
+:::
+
+## Xray v26+ Anti-Censorship Options
+
+In addition to inbound definitions, Marzeta supports per-host and global anti-censorship parameters (configured in **Host Settings** or **Marzeta Control Center** `/#/marzeta`):
+
+- **Fragment** (`fragment_setting`): TLS ClientHello / packet fragmentation rule in `length,interval,packets` format (e.g. `10-20,10-20,tlshello`).
+- **Noise** (`noise_setting`): UDP noise packet injection (e.g. `rand:10-20,10-20`).
+- **ECH** (`ech_setting`): Encrypted Client Hello force-query domain / config.
+- **Finalmask / Sudoku** (`finalmask_setting`): Finalmask obfuscation parameters for Xray v26+.
+- **TLS Certificate Pinning**: `pinned_peer_cert_sha256` and `verify_peer_cert_by_name` for strict peer certificate verification.
 
 ## Notes
 
