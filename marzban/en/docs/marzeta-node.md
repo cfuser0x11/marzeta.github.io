@@ -10,15 +10,15 @@ Marzeta Node allows you to distribute traffic load among different servers and e
 
 - Install Marzeta Node on your server using this command.
 ```bash
-sudo bash -c "$(curl -sL https://github.com/cfuser0x11/marzeta-scripts/raw/master/marzban-node.sh)" @ install
+sudo bash -c "$(curl -sL https://github.com/cfuser0x11/Marzeta-scripts/raw/master/marzban-node.sh)" @ install
 ```
 - Install Marzeta Node on your server using this command with custom name.
 ```bash
-sudo bash -c "$(curl -sL https://github.com/cfuser0x11/marzeta-scripts/raw/master/marzban-node.sh)" @ install --name marzban-node2
+sudo bash -c "$(curl -sL https://github.com/cfuser0x11/Marzeta-scripts/raw/master/marzban-node.sh)" @ install --name marzban-node2
 ```
 - Or you can only install this script (marzban-node command) on your server by using this command.
 ```bash
-sudo bash -c "$(curl -sL https://github.com/cfuser0x11/marzeta-scripts/raw/master/marzban-node.sh)" @ install-script
+sudo bash -c "$(curl -sL https://github.com/cfuser0x11/Marzeta-scripts/raw/master/marzban-node.sh)" @ install-script
 ```
 ::: tip Tip
 - Use the following command to view all Marzeta Node commands.

@@ -16,7 +16,7 @@ By running the quick installation command:
 First, execute the following command.
 
 ```bash
-sudo bash -c "$(curl -sL https://github.com/cfuser0x11/marzeta-scripts/raw/master/marzban.sh)" @ install
+sudo bash -c "$(curl -sL https://github.com/cfuser0x11/Marzeta-scripts/raw/master/marzban.sh)" @ install
 ```
 
 ::: tip After Installation

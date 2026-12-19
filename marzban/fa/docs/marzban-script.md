@@ -10,15 +10,15 @@ title: اسکریپت مرزبان
 
 - با دستور زیر مرزبان را با دیتابیس `SQLite` روی سرور خود نصب کنید.
 ```bash
-sudo bash -c "$(curl -sL https://github.com/cfuser0x11/marzeta-scripts/raw/master/marzban.sh)" @ install
+sudo bash -c "$(curl -sL https://github.com/cfuser0x11/Marzeta-scripts/raw/master/marzban.sh)" @ install
 ```
 - با دستور زیر مرزبان را با دیتابیس `MySQL` روی سرور خود نصب کنید.
 ```bash
-sudo bash -c "$(curl -sL https://github.com/cfuser0x11/marzeta-scripts/raw/master/marzban.sh)" @ install --database mysql
+sudo bash -c "$(curl -sL https://github.com/cfuser0x11/Marzeta-scripts/raw/master/marzban.sh)" @ install --database mysql
 ```
 - با دستور زیر مرزبان را با دیتابیس `MariaDB` روی سرور خود نصب کنید.
 ```bash
-sudo bash -c "$(curl -sL https://github.com/cfuser0x11/marzeta-scripts/raw/master/marzban.sh)" @ install --database mariadb
+sudo bash -c "$(curl -sL https://github.com/cfuser0x11/Marzeta-scripts/raw/master/marzban.sh)" @ install --database mariadb
 ```
 ::: tip نکته
 - اگر تعداد کاربرها و نودهای شما کم است دیتابیس `SQLite` برای شما مناسب است، اما برای تعداد کاربرها و نودهای زیاد حتما پیشنهاد می‌شود مرزبان را با دیتابیس `MySQL` راه‌اندازی کنید. دیتابیس `SQLite` همیشه تک کانکشن است و اگر تعداد کاربرها و نودهای شما زیاد باشد باعث کانکشن بیشتر به دیتابیس میشه و به احتمال زیاد دیتابیس‌تون قفل خواهد شد.
@@ -28,37 +28,37 @@ sudo bash -c "$(curl -sL https://github.com/cfuser0x11/marzeta-scripts/raw/maste
 :::
 - دستور زیر یک نمونه برای نصب ورژن خاصی از مرزبان با دیتابیس `SQLite` است.
 ```bash
-sudo bash -c "$(curl -sL https://github.com/cfuser0x11/marzeta-scripts/raw/master/marzban.sh)" @ install --version v0.5.2
+sudo bash -c "$(curl -sL https://github.com/cfuser0x11/Marzeta-scripts/raw/master/marzban.sh)" @ install --version v0.5.2
 ```
 - دستور زیر یک نمونه برای نصب ورژن خاصی از مرزبان با دیتابیس `MySQL` است.
 ```bash
-sudo bash -c "$(curl -sL https://github.com/cfuser0x11/marzeta-scripts/raw/master/marzban.sh)" @ install --database mysql --version v0.5.2
+sudo bash -c "$(curl -sL https://github.com/cfuser0x11/Marzeta-scripts/raw/master/marzban.sh)" @ install --database mysql --version v0.5.2
 ```
 - دستور زیر یک نمونه برای نصب ورژن خاصی از مرزبان با دیتابیس `MariaDB` است.
 ```bash
-sudo bash -c "$(curl -sL https://github.com/cfuser0x11/marzeta-scripts/raw/master/marzban.sh)" @ install --database mariadb --version v0.5.2
+sudo bash -c "$(curl -sL https://github.com/cfuser0x11/Marzeta-scripts/raw/master/marzban.sh)" @ install --database mariadb --version v0.5.2
 ```
 ::: warning توجه
 دیتابیس MySQL در نسخه `v0.3.2` و بالاتر پشتیبانی می‌شود.
 :::
 - با دستور زیر ورژن دولوپر مرزبان را با دیتابیس `SQLite` روی سرور خود نصب کنید.
 ```bash
-sudo bash -c "$(curl -sL https://github.com/cfuser0x11/marzeta-scripts/raw/master/marzban.sh)" @ install --dev
+sudo bash -c "$(curl -sL https://github.com/cfuser0x11/Marzeta-scripts/raw/master/marzban.sh)" @ install --dev
 ```
 - با دستور زیر ورژن دولوپر مرزبان را با دیتابیس `MySQL` روی سرور خود نصب کنید.
 ```bash
-sudo bash -c "$(curl -sL https://github.com/cfuser0x11/marzeta-scripts/raw/master/marzban.sh)" @ install --database mysql --dev
+sudo bash -c "$(curl -sL https://github.com/cfuser0x11/Marzeta-scripts/raw/master/marzban.sh)" @ install --database mysql --dev
 ```
 - با دستور زیر ورژن دولوپر مرزبان را با دیتابیس `MariaDB` روی سرور خود نصب کنید.
 ```bash
-sudo bash -c "$(curl -sL https://github.com/cfuser0x11/marzeta-scripts/raw/master/marzban.sh)" @ install --database mariadb --dev
+sudo bash -c "$(curl -sL https://github.com/cfuser0x11/Marzeta-scripts/raw/master/marzban.sh)" @ install --database mariadb --dev
 ```
 ::: warning توجه
 - ورژن دولوپر مرزبان مداوم در حال تغییر و آزمایش است، از این رو فقط برای کسانی پیشنهاد می‌شود که دانش برنامه‌نویسی دارند، پس اگر کاربر ساده هستید این ورژن را نصب نکنید چراکه ممکنه تغییرات باعث ایجاد باگ در عملکرد پنل و همینطور دیتابیس شما بشود.
 :::
 - با دستور زیر فقط اسکریپت را نصب کنید تا کامندهای مرزبان را داشته باشید.
 ```bash
-sudo bash -c "$(curl -sL https://github.com/cfuser0x11/marzeta-scripts/raw/master/marzban.sh)" @ install-script
+sudo bash -c "$(curl -sL https://github.com/cfuser0x11/Marzeta-scripts/raw/master/marzban.sh)" @ install-script
 ```
 ::: tip نکته
 - برای دیدن همه کامندهای مرزبان از کامند زیر استفاده کنید.
@@ -71,15 +71,15 @@ marzban help
 
 - با دستور زیر مرزبان نود را روی سرور خود نصب کنید.
 ```bash
-sudo bash -c "$(curl -sL https://github.com/cfuser0x11/marzeta-scripts/raw/master/marzban-node.sh)" @ install
+sudo bash -c "$(curl -sL https://github.com/cfuser0x11/Marzeta-scripts/raw/master/marzban-node.sh)" @ install
 ```
 - با دستور زیر مرزبان نود را با اسم دلخواه خودتان روی سرور نصب کنید.
 ```bash
-sudo bash -c "$(curl -sL https://github.com/cfuser0x11/marzeta-scripts/raw/master/marzban-node.sh)" @ install --name marzban-node2
+sudo bash -c "$(curl -sL https://github.com/cfuser0x11/Marzeta-scripts/raw/master/marzban-node.sh)" @ install --name marzban-node2
 ```
 - با دستور زیر فقط اسکریپت را نصب کنید تا کامندهای مرزبان نود را داشته باشید.
 ```bash
-sudo bash -c "$(curl -sL https://github.com/cfuser0x11/marzeta-scripts/raw/master/marzban-node.sh)" @ install-script
+sudo bash -c "$(curl -sL https://github.com/cfuser0x11/Marzeta-scripts/raw/master/marzban-node.sh)" @ install-script
 ```
 ::: tip نکته
 - برای دیدن همه کامندهای مرزبان نود از کامند زیر استفاده کنید.

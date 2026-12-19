@@ -16,7 +16,7 @@ MariaDB در نسخه `v0.3.2` و بالاتر پشتیبانی می‌شود.
 
 - اگر هنوز مرزبان را نصب نکرده‌اید، با دستور زیر مرزبان را با دیتابیس `MariaDB` روی سرور خود نصب کنید.
 ```bash
-sudo bash -c "$(curl -sL https://github.com/cfuser0x11/marzeta-scripts/raw/master/marzban.sh)" @ install --database mariadb
+sudo bash -c "$(curl -sL https://github.com/cfuser0x11/Marzeta-scripts/raw/master/marzban.sh)" @ install --database mariadb
 ```
 
 ::: tip نکته

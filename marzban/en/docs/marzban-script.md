@@ -1,24 +1,24 @@
 ---
-title: Marzban Script
+title: Marzeta Script
 ---
 
-# Marzban Script 
+# Marzeta Script 
 
-In this section, you can see scripts in order to setup Marzban or Marzeta Node.
+In this section, you can see scripts in order to setup Marzeta or Marzeta Node.
 
 ## Setup Marzban Panel  
 
 - Install Marzban with the `SQLite` database on your server using this command.
 ```bash
-sudo bash -c "$(curl -sL https://github.com/cfuser0x11/marzeta-scripts/raw/master/marzban.sh)" @ install
+sudo bash -c "$(curl -sL https://github.com/cfuser0x11/Marzeta-scripts/raw/master/marzban.sh)" @ install
 ```
 - Install Marzban with the `MySQL` database on your server using this command.
 ```bash
-sudo bash -c "$(curl -sL https://github.com/cfuser0x11/marzeta-scripts/raw/master/marzban.sh)" @ install --database mysql
+sudo bash -c "$(curl -sL https://github.com/cfuser0x11/Marzeta-scripts/raw/master/marzban.sh)" @ install --database mysql
 ```
 - Install Marzban with the `MariaDB` database on your server using this command.
 ```bash
-sudo bash -c "$(curl -sL https://github.com/cfuser0x11/marzeta-scripts/raw/master/marzban.sh)" @ install --database mariadb
+sudo bash -c "$(curl -sL https://github.com/cfuser0x11/Marzeta-scripts/raw/master/marzban.sh)" @ install --database mariadb
 ```
 ::: tip Tip
 - If you have a small number of users and nodes, the `SQLite` database is suitable for you. However, for a large number of users and nodes, it is strongly recommended to set up Marzban with the `MySQL` database. `SQLite` is always single-connection, and if you have many users and nodes, it will lead to more connections to the database, which will likely cause your database to lock.
@@ -28,37 +28,37 @@ sudo bash -c "$(curl -sL https://github.com/cfuser0x11/marzeta-scripts/raw/maste
 :::
 - This is an example for installing a specific version of Marzban with the `SQLite` database.
 ```bash
-sudo bash -c "$(curl -sL https://github.com/cfuser0x11/marzeta-scripts/raw/master/marzban.sh)" @ install --version v0.5.2
+sudo bash -c "$(curl -sL https://github.com/cfuser0x11/Marzeta-scripts/raw/master/marzban.sh)" @ install --version v0.5.2
 ```
 - This is an example for installing a specific version of Marzban with the `MySQL` database.
 ```bash
-sudo bash -c "$(curl -sL https://github.com/cfuser0x11/marzeta-scripts/raw/master/marzban.sh)" @ install --database mysql --version v0.5.2
+sudo bash -c "$(curl -sL https://github.com/cfuser0x11/Marzeta-scripts/raw/master/marzban.sh)" @ install --database mysql --version v0.5.2
 ```
 - - This is an example for installing a specific version of Marzban with the `MariaDB` database.
 ```bash
-sudo bash -c "$(curl -sL https://github.com/cfuser0x11/marzeta-scripts/raw/master/marzban.sh)" @ install --database mariadb --version v0.5.2
+sudo bash -c "$(curl -sL https://github.com/cfuser0x11/Marzeta-scripts/raw/master/marzban.sh)" @ install --database mariadb --version v0.5.2
 ```
 ::: warning Warning
 - MySQL database is supported in version `v0.3.2` and later.
 :::
 - To install the developer version of Marzban with the `SQLite` database on your server, use the following command.
 ```bash
-sudo bash -c "$(curl -sL https://github.com/cfuser0x11/marzeta-scripts/raw/master/marzban.sh)" @ install --dev
+sudo bash -c "$(curl -sL https://github.com/cfuser0x11/Marzeta-scripts/raw/master/marzban.sh)" @ install --dev
 ```
 - To install the developer version of Marzban with the `MySQL` database on your server, use the following command.
 ```bash
-sudo bash -c "$(curl -sL https://github.com/cfuser0x11/marzeta-scripts/raw/master/marzban.sh)" @ install --database mysql --dev
+sudo bash -c "$(curl -sL https://github.com/cfuser0x11/Marzeta-scripts/raw/master/marzban.sh)" @ install --database mysql --dev
 ```
 - To install the developer version of Marzban with the `MariaDB` database on your server, use the following command.
 ```bash
-sudo bash -c "$(curl -sL https://github.com/cfuser0x11/marzeta-scripts/raw/master/marzban.sh)" @ install --database mariadb --dev
+sudo bash -c "$(curl -sL https://github.com/cfuser0x11/Marzeta-scripts/raw/master/marzban.sh)" @ install --database mariadb --dev
 ```
 ::: warning Warning
 - The developer version of Marzban is constantly changing and under testing, so it is only recommended for those with programming knowledge. If you are a simple user, do not install this version as the changes may cause bugs in the performance of the panel and your database.
 :::
 - You can only install this script (marzban command) on your server by using this command.
 ```bash
-sudo bash -c "$(curl -sL https://github.com/cfuser0x11/marzeta-scripts/raw/master/marzban.sh)" @ install-script
+sudo bash -c "$(curl -sL https://github.com/cfuser0x11/Marzeta-scripts/raw/master/marzban.sh)" @ install-script
 ```
 ::: tip Tip
 - Use the following command to view all Marzban commands.
@@ -71,15 +71,15 @@ marzban help
 
 - Install Marzeta Node on your server using this command.
 ```bash
-sudo bash -c "$(curl -sL https://github.com/cfuser0x11/marzeta-scripts/raw/master/marzban-node.sh)" @ install
+sudo bash -c "$(curl -sL https://github.com/cfuser0x11/Marzeta-scripts/raw/master/marzban-node.sh)" @ install
 ```
 - Install Marzeta Node on your server using this command with custom name.
 ```bash
-sudo bash -c "$(curl -sL https://github.com/cfuser0x11/marzeta-scripts/raw/master/marzban-node.sh)" @ install --name marzban-node2
+sudo bash -c "$(curl -sL https://github.com/cfuser0x11/Marzeta-scripts/raw/master/marzban-node.sh)" @ install --name marzban-node2
 ```
 - Or you can only install this script (marzban-node command) on your server by using this command.
 ```bash
-sudo bash -c "$(curl -sL https://github.com/cfuser0x11/marzeta-scripts/raw/master/marzban-node.sh)" @ install-script
+sudo bash -c "$(curl -sL https://github.com/cfuser0x11/Marzeta-scripts/raw/master/marzban-node.sh)" @ install-script
 ```
 ::: tip Tip
 - Use the following command to view all Marzeta Node commands.
@@ -88,7 +88,7 @@ marzban-node help
 ```
 :::
 
-## Marzban Commands 
+## Marzeta Commands 
 
 - Use the following command to view all Marzban commands.
 ```

@@ -12,15 +12,15 @@ title: نود Marzeta
 
 - با دستور زیر نود Marzeta را روی سرور خود نصب کنید.
 ```bash
-sudo bash -c "$(curl -sL https://github.com/cfuser0x11/marzeta-scripts/raw/master/marzban-node.sh)" @ install
+sudo bash -c "$(curl -sL https://github.com/cfuser0x11/Marzeta-scripts/raw/master/marzban-node.sh)" @ install
 ```
 - با دستور زیر نود Marzeta را با اسم دلخواه خودتان روی سرور نصب کنید.
 ```bash
-sudo bash -c "$(curl -sL https://github.com/cfuser0x11/marzeta-scripts/raw/master/marzban-node.sh)" @ install --name marzban-node2
+sudo bash -c "$(curl -sL https://github.com/cfuser0x11/Marzeta-scripts/raw/master/marzban-node.sh)" @ install --name marzban-node2
 ```
 - با دستور زیر فقط اسکریپت را نصب کنید تا کامندهای نود Marzeta را داشته باشید.
 ```bash
-sudo bash -c "$(curl -sL https://github.com/cfuser0x11/marzeta-scripts/raw/master/marzban-node.sh)" @ install-script
+sudo bash -c "$(curl -sL https://github.com/cfuser0x11/Marzeta-scripts/raw/master/marzban-node.sh)" @ install-script
 ```
 ::: tip نکته
 - برای دیدن همه کامندهای نود Marzeta از کامند زیر استفاده کنید.

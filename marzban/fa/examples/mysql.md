@@ -23,7 +23,7 @@ MySQL در نسخه `v0.3.2` و بالاتر پشتیبانی می‌شود.
 - اگر هنوز مرزبان را نصب نکرده‌اید، با دستور زیر می‌توانید مرزبان را از ابتدا با دیتابیس `MySQL` راه‌اندازی کنید.
 
 ```bash
-sudo bash -c "$(curl -sL https://github.com/cfuser0x11/marzeta-scripts/raw/master/marzban.sh)" @ install --database mysql
+sudo bash -c "$(curl -sL https://github.com/cfuser0x11/Marzeta-scripts/raw/master/marzban.sh)" @ install --database mysql
 ```
 
 ::: tip نکته

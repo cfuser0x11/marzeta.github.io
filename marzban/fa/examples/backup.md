@@ -14,7 +14,7 @@ title: بک‌آپ اتوماتیک
 
 اسکریپت زیر را اجرا کنید تا همه کامندهای مرزبان را داشته باشید.
 ```bash
-sudo bash -c "$(curl -sL https://github.com/cfuser0x11/marzeta-scripts/raw/master/marzban.sh)" @ install-script
+sudo bash -c "$(curl -sL https://github.com/cfuser0x11/Marzeta-scripts/raw/master/marzban.sh)" @ install-script
 ```
 
 ### مرحله دوم

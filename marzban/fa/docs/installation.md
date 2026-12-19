@@ -16,7 +16,7 @@ title: راه‌اندازی
 ابتدا دستور زیر را اجرا کنید.
 
 ```bash
-sudo bash -c "$(curl -sL https://github.com/cfuser0x11/marzeta-scripts/raw/master/marzban.sh)" @ install
+sudo bash -c "$(curl -sL https://github.com/cfuser0x11/Marzeta-scripts/raw/master/marzban.sh)" @ install
 ```
 ::: tip بعد از نصب
 - لاگ های مرزبان نمایش داده خواهد شد که با فشردن `Ctrl+C` می‌توانید آن را متوقف کنید.
