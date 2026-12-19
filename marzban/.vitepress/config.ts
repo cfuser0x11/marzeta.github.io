@@ -5,7 +5,7 @@ import russianThemeConfig from '../ru/config'
 
 type ThemeConfig = LocaleSpecificConfig<DefaultTheme.Config> & { label: string; link?: string }
 
-export const BASE = '/marzeta.github.io/'
+export const BASE = '/'
 
 const persianLang: ThemeConfig = {
   label: 'فارسی',
@@ -62,6 +62,6 @@ export default defineConfig({
     },
   },
   sitemap: {
-    hostname: 'https://cfuser0x11.github.io/marzeta.github.io',
+    hostname: 'https://marzeta.c4w.su',
   },
 })
