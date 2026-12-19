@@ -30,7 +30,7 @@ export const config: DefaultTheme.Config = {
         { text: 'سابسکریپشن', link: '/fa/docs/subscription' },
         { text: 'نود Marzeta ✨', link: '/fa/docs/marzeta-node' },
         { text: 'ربات تلگرام', link: '/fa/docs/telegram-bot' },
-        { text: 'اسکریپت مرزبان', link: '/fa/docs/marzban-script' },
+        { text: 'اسکریپت Marzeta', link: '/fa/docs/marzban-script' },
         { text: 'خط فرمان (CLI)', link: '/fa/docs/marzban-cli' },
         { text: 'API', link: '/fa/docs/api' },
         { text: 'Webhook', link: '/fa/docs/webhook' },

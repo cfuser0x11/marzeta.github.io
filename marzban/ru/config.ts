@@ -27,7 +27,7 @@ export const config = {
         { text: 'Подписки', link: '/ru/docs/subscription' },
         { text: 'Узел Marzeta ✨', link: '/ru/docs/marzeta-node' },
         { text: 'Telegram-бот', link: '/ru/docs/telegram-bot' },
-        { text: 'Marzban Scrips', link: '/ru/docs/marzban-script' },
+        { text: 'Marzeta Script', link: '/ru/docs/marzban-script' },
         { text: 'CLI', link: '/ru/docs/marzban-cli' },
         { text: 'API', link: '/ru/docs/api' },
         { text: 'Webhook', link: '/ru/docs/webhook' },

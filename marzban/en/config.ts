@@ -28,7 +28,7 @@ export const config = {
         { text: 'Subscriptions', link: '/en/docs/subscription' },
         { text: 'Marzeta Node ✨', link: '/en/docs/marzeta-node' },
         { text: 'Telegram bot', link: '/en/docs/telegram-bot' },
-        { text: 'Marzban script', link: '/en/docs/marzban-script' },
+        { text: 'Marzeta script', link: '/en/docs/marzban-script' },
         { text: 'CLI', link: '/en/docs/marzban-cli' },
         { text: 'API', link: '/en/docs/api' },
         { text: 'Webhook', link: '/en/docs/webhook' },
