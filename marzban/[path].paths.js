@@ -21,14 +21,14 @@ import {withBase, useRouter} from 'vitepress'
 
 const { go } = useRouter();
 
-go(withBase('/fa/${location}'))
+go(withBase('/en/${location}'))
 </script>
 `
 
 export default {
   async paths() {
-    return walk('./marzban/fa').map((filePath) => {
-      const path = filePath.replace('./marzban/fa/', '').replace('.md', '')
+    return walk('./marzban/en').map((filePath) => {
+      const path = filePath.replace('./marzban/en/', '').replace('.md', '')
       return {
         params: { path },
         content: developmentContent(path),
