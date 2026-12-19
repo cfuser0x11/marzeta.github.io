@@ -7,7 +7,7 @@ title: Смена версии xray-core
 bash <(wget -qO- https://raw.githubusercontent.com/DigneZzZ/marzban_core_change/main/change.sh)
 ```
 
-## С помощью руководства ниже, Вы сможете изменить ядро вашего Xray-core в Marzban или Marzban Node.
+## С помощью руководства ниже, Вы сможете изменить ядро вашего Xray-core в Marzban или Marzeta Node.
 
 ## Смена ядра на сервере панели
 
@@ -61,11 +61,11 @@ bash <(wget -qO- https://raw.githubusercontent.com/DigneZzZ/marzban_core_change/
 5. Устанавливаем значение переменной `XRAY_EXECUTABLE_PATH` 
 
     ```bash
-    sudo nano ~/Marzban-node/docker-compose.yml
+    sudo nano ~/Marzeta Node/docker-compose.yml
     ```
 
     ```yaml
-    // ~/Marzban-node/docker-compose.yml
+    // ~/Marzeta Node/docker-compose.yml
     services:
       marzban-node:
         image: gozargah/marzban-node:latest
@@ -84,6 +84,6 @@ bash <(wget -qO- https://raw.githubusercontent.com/DigneZzZ/marzban_core_change/
     ```
 6. Перезапускаем узел
     ```bash
-    cd ~/Marzban-node
+    cd ~/Marzeta Node
     docker compose down --remove-orphans; docker compose up -d
     ```

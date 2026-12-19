@@ -26,7 +26,7 @@ export const config = {
         { text: 'Core Settings', link: '/en/docs/core-settings' },
         { text: 'Host settings', link: '/en/docs/host-settings' },
         { text: 'Subscriptions', link: '/en/docs/subscription' },
-        { text: 'Marzeta Node ✨', link: '/en/docs/marzban-node' },
+        { text: 'Marzeta Node ✨', link: '/en/docs/marzeta-node' },
         { text: 'Telegram bot', link: '/en/docs/telegram-bot' },
         { text: 'Marzban script', link: '/en/docs/marzban-script' },
         { text: 'CLI', link: '/en/docs/marzban-cli' },

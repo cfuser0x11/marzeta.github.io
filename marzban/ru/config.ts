@@ -25,7 +25,7 @@ export const config = {
         { text: 'Xray входящих', link: '/ru/docs/xray-inbounds' },
         { text: 'Настройки хоста', link: '/ru/docs/host-settings' },
         { text: 'Подписки', link: '/ru/docs/subscription' },
-        { text: 'Узел Marzeta ✨', link: '/ru/docs/marzban-node' },
+        { text: 'Узел Marzeta ✨', link: '/ru/docs/marzeta-node' },
         { text: 'Telegram-бот', link: '/ru/docs/telegram-bot' },
         { text: 'Marzban Scrips', link: '/ru/docs/marzban-script' },
         { text: 'CLI', link: '/ru/docs/marzban-cli' },

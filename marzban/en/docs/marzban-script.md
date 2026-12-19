@@ -4,7 +4,7 @@ title: Marzban Script
 
 # Marzban Script 
 
-In this section, you can see scripts in order to setup Marzban or Marzban-node.
+In this section, you can see scripts in order to setup Marzban or Marzeta Node.
 
 ## Setup Marzban Panel  
 
@@ -67,13 +67,13 @@ marzban help
 ```
 :::
 
-## Setup Marzban-node 
+## Setup Marzeta Node 
 
-- Install Marzban-node on your server using this command.
+- Install Marzeta Node on your server using this command.
 ```bash
 sudo bash -c "$(curl -sL https://github.com/cfuser0x11/marzeta-scripts/raw/master/marzban-node.sh)" @ install
 ```
-- Install Marzban-node on your server using this command with custom name.
+- Install Marzeta Node on your server using this command with custom name.
 ```bash
 sudo bash -c "$(curl -sL https://github.com/cfuser0x11/marzeta-scripts/raw/master/marzban-node.sh)" @ install --name marzban-node2
 ```
@@ -82,7 +82,7 @@ sudo bash -c "$(curl -sL https://github.com/cfuser0x11/marzeta-scripts/raw/maste
 sudo bash -c "$(curl -sL https://github.com/cfuser0x11/marzeta-scripts/raw/master/marzban-node.sh)" @ install-script
 ```
 ::: tip Tip
-- Use the following command to view all Marzban-node commands.
+- Use the following command to view all Marzeta Node commands.
 ```bash
 marzban-node help
 ```
@@ -153,45 +153,45 @@ v1.8.24
 ```
 :::
 
-## Marzban-node Commands 
+## Marzeta Node Commands 
 
-- Use the following command to view all Marzban-node commands.
+- Use the following command to view all Marzeta Node commands.
 ```
 marzban-node help 
 ```
-- Turn Marzban-node on using this command.
+- Turn Marzeta Node on using this command.
 ```
 marzban-node up 
 ```
-- Turn Marzban-node off using this command.
+- Turn Marzeta Node off using this command.
 ```
 marzban-node down 
 ```
-- Restart Marzban-node using this command.
+- Restart Marzeta Node using this command.
 ```
 marzban-node restart 
 ```
-- View Marzban-node's status using the this command.
+- View Marzeta Node's status using the this command.
 ```
 marzban-node status 
 ```
-- View Marzban-node's logs using this command.
+- View Marzeta Node's logs using this command.
 ```
 marzban-node logs 
 ```
-- Update Marzban-node using this command.
+- Update Marzeta Node using this command.
 ```
 marzban-node update 
 ```
-- Delete Marzban-node from your server using this command.
+- Delete Marzeta Node from your server using this command.
 ```
 marzban-node uninstall 
 ```
-- Edit Marzban-node's docker using this command.
+- Edit Marzeta Node's docker using this command.
 ```
 marzban-node edit 
 ```
-- Change `Xray` core version of Marzban-node using this command.
+- Change `Xray` core version of Marzeta Node using this command.
 ```
 marzban-node core-update 
 ```

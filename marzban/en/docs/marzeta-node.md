@@ -1,18 +1,18 @@
 ---
-title: Marzban Node
+title: Marzeta Node
 ---
 
-# Marzban Node
+# Marzeta Node
 
-Marzban Node allows you to distribute traffic load among different servers and enables the use of servers with various locations. Using this guide, you can configure and set up the Marzban Node on one or more side servers and connect them to the Marzban panel so that you can utilize these servers in your configurations. You will also see how to connect a node to multiple Marzban panels down below.
+Marzeta Node allows you to distribute traffic load among different servers and enables the use of servers with various locations. Using this guide, you can configure and set up the Marzeta Node on one or more side servers and connect them to the Marzeta panel so that you can utilize these servers in your configurations. You will also see how to connect a node to multiple Marzeta panels down below.
 
 ## Quick Installation (Recommended)
 
-- Install Marzban-node on your server using this command.
+- Install Marzeta Node on your server using this command.
 ```bash
 sudo bash -c "$(curl -sL https://github.com/cfuser0x11/marzeta-scripts/raw/master/marzban-node.sh)" @ install
 ```
-- Install Marzban-node on your server using this command with custom name.
+- Install Marzeta Node on your server using this command with custom name.
 ```bash
 sudo bash -c "$(curl -sL https://github.com/cfuser0x11/marzeta-scripts/raw/master/marzban-node.sh)" @ install --name marzban-node2
 ```
@@ -21,14 +21,14 @@ sudo bash -c "$(curl -sL https://github.com/cfuser0x11/marzeta-scripts/raw/maste
 sudo bash -c "$(curl -sL https://github.com/cfuser0x11/marzeta-scripts/raw/master/marzban-node.sh)" @ install-script
 ```
 ::: tip Tip
-- Use the following command to view all Marzban-node commands.
+- Use the following command to view all Marzeta Node commands.
 ```bash
 marzban-node help
 ```
 :::
 
 ::: tip Tip
-Marzban-node commands are thoroughly explained in [Marzban Script](https://marzeta.c4w.su/en/docs/marzban-script) document.
+Marzeta Node commands are thoroughly explained in [Marzban Script](https://marzeta.c4w.su/en/docs/marzban-script) document.
 :::
 
 ## Manual Installation (Advanced)
@@ -49,9 +49,9 @@ git clone https://github.com/cfuser0x11/marzeta-node
 mkdir /var/lib/marzban-node 
 ```
 
-- To establish a secure connection between Marzban Node and Marzban Panel, you need to make certain changes in the `docker-compose.yml` file. So, navigate to the main directory of Marzban Node and open this file for editing.
+- To establish a secure connection between Marzeta Node and Marzban Panel, you need to make certain changes in the `docker-compose.yml` file. So, navigate to the main directory of Marzeta Node and open this file for editing.
 ```bash
-cd ~/Marzban-node
+cd ~/Marzeta Node
 nano docker-compose.yml
 ```
 
@@ -91,7 +91,7 @@ If you intend to change the connection ports of the node to Marzban, you can add
 :::
 
 ::: details Using `.env` (Optional)
-If you wish, you can set the Marzban Node environment variables from the `.env` file.
+If you wish, you can set the Marzeta Node environment variables from the `.env` file.
 
 Create a copy of the `.env.example` file, open it for editing, and make the necessary changes in this file.
 ```bash
@@ -129,7 +129,7 @@ Then, click on `Add New Mazrban Node`, and add a new node.
 nano /var/lib/marzban-node/ssl_client_cert.pem
 ```
  
-- Then run the command in Marzban Node directory.
+- Then run the command in Marzeta Node directory.
 ```bash
 docker compose up -d
 ```
@@ -141,7 +141,7 @@ docker compose up -d
 2. Enter the IP address of the node in the `Address` section.
 3. Leave default connection ports for the node including `Port` and `API Port` unchanged.
 4. In the `Usage Ratio` section, you can change the node consumption coefficient. The default value is `1`.
-5. If you want your Marzban Node's host to be added for all inbounds as a new host, checkmark `Add this node as a new host for every inbound`.
+5. If you want your Marzeta Node's host to be added for all inbounds as a new host, checkmark `Add this node as a new host for every inbound`.
 
 ::: tip Note
 You can disable this checkmark and manually add the Node server IP only for necessary connections as a host in the `Host Settings` section.
@@ -153,7 +153,7 @@ You can disable this checkmark and manually add the Node server IP only for nece
 If you have enabled a firewall on the Node server, you need to open ports for both panel connections and inbound ports in the Node server firewall.
 :::
 
-## Connect Marzban Node to Multiple Panels
+## Connect Marzeta Node to Multiple Panels
 
 If you need to connect a Node server to multiple Marzban Panels, you need to add a new node service in the `docker-compose.yml` file for each panel. This can be done in two ways.
 
@@ -208,7 +208,7 @@ services:
 :::
 
 - Then get the necessary certificates from the panels and place them in the specified paths.
-- Proceed to run Marzban Node
+- Proceed to run Marzeta Node
 ```bash
 docker compose up -d
 ```
@@ -273,7 +273,7 @@ services:
 ```
 :::      
 
-- Once you have received the necessary certificates from the panels and placed them in the specified paths, proceed to run Marzban Node.
+- Once you have received the necessary certificates from the panels and placed them in the specified paths, proceed to run Marzeta Node.
 
 - The connection ports of the node for the panels and the specified ports for the inbounds will be as follows:
 
@@ -287,11 +287,11 @@ services:
 If you intend to use Warp on the node server and have configured the `docker-compose.yml` file with the `Port Mapping` mode, you need to enable Warp with the `Xray` core. Warp will not work on the node server if you are using the `Wireguard` core.
 :::
 
-## Update Marzban Node
+## Update Marzeta Node
 
-- To update the Marzban Node, execute the following commands in order.
+- To update the Marzeta Node, execute the following commands in order.
 ```bash
-cd ~/Marzban-node
+cd ~/Marzeta Node
 docker compose pull
 docker compose down --remove-orphans; docker compose up -d
 ```
@@ -300,20 +300,20 @@ docker compose down --remove-orphans; docker compose up -d
 ## Additional Tips
 
 ::: tip Tip One
-If you've made changes in the `docker-compose.yml` file, restart Marzban Node using the following command to apply the changes:
+If you've made changes in the `docker-compose.yml` file, restart Marzeta Node using the following command to apply the changes:
 ```bash
-cd ~/Marzban-node
+cd ~/Marzeta Node
 docker compose down --remove-orphans; docker compose up -d
 ```
-To view the logs of the Marzban Node, use the following command.
+To view the logs of the Marzeta Node, use the following command.
 ```bash
-cd ~/Marzban-node
+cd ~/Marzeta Node
 docker compose logs -f
 ```
 :::
 
 ::: tip Tip Two
-If Marzban Node is not running the latest version of Xray and you wish to manually upgrade or downgrade it for any reason, you can do this by following the tutorial on [Changing Xray Core Version](https://marzeta.c4w.su/en/examples/change-xray-version).
+If Marzeta Node is not running the latest version of Xray and you wish to manually upgrade or downgrade it for any reason, you can do this by following the tutorial on [Changing Xray Core Version](https://marzeta.c4w.su/en/examples/change-xray-version).
 :::
 
 ::: tip Tip Three
@@ -326,13 +326,13 @@ If you plan to use TLS-configured settings, you must obtain a certificate for yo
 
 ## Configuration
 
-You can see the list of Marzban Node environment variables in this section. You can set all of these variables in the `docker-compose.yml` file or the `.env` file related to the Marzban Node.
+You can see the list of Marzeta Node environment variables in this section. You can set all of these variables in the `docker-compose.yml` file or the `.env` file related to the Marzeta Node.
 
 ::: details Environment Variables
 ### SERVICE_PORT
 - Default value: `62050`
 
-Service port for the Marzban Node
+Service port for the Marzeta Node
 
 ### XRAY_API_PORT 
 - Default value: `62051`
@@ -371,6 +371,6 @@ Enable development mode
 ### SERVICE_PROTOCOL  
 - Default value: `rpyc`
 
-Service protocol for the Marzban Node
+Service protocol for the Marzeta Node
 
 :::

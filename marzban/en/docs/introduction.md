@@ -12,7 +12,7 @@ Marzban is designed as a platform focused on simplicity and efficiency. It cater
 ## Features
 - Ready-to-use web-based user interface
 - Implemented as a REST API
-- Supports integration with multiple servers for infrastructure distribution and scalability ([Marzban-node](/docs/marzban-node)) <Badge type="tip">New</Badge>
+- Supports integration with multiple servers for infrastructure distribution and scalability ([Marzeta Node](/docs/marzeta-node)) <Badge type="tip">New</Badge>
 - Supports Vmess, VLESS, Trojan, and Shadowsocks protocols
 - Ability to activate multiple protocols for each user
 - Ability to create multiple users on a single inbound

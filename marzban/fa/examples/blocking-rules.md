@@ -142,10 +142,10 @@ wget -O /var/lib/marzban/assets/iran.dat https://github.com/bootmortis/iran-host
 
  ### قدم سوم: تنظیم فایل docker-compose.yml
 
- وارد پوشه `Marzban-node` شوید.
+ وارد پوشه `Marzeta Node` شوید.
 
 ``` bash
-cd Marzban-node
+cd Marzeta Node
 ```
 
 با دستور زیر فایل `docker-compose.yml` را باز کنید.

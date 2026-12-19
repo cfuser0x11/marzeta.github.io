@@ -28,7 +28,7 @@ export const config: DefaultTheme.Config = {
         { text: 'تنظیمات Core', link: '/fa/docs/core-settings' },
         { text: 'تنظیمات هاست', link: '/fa/docs/host-settings' },
         { text: 'سابسکریپشن', link: '/fa/docs/subscription' },
-        { text: 'نود Marzeta ✨', link: '/fa/docs/marzban-node' },
+        { text: 'نود Marzeta ✨', link: '/fa/docs/marzeta-node' },
         { text: 'ربات تلگرام', link: '/fa/docs/telegram-bot' },
         { text: 'اسکریپت مرزبان', link: '/fa/docs/marzban-script' },
         { text: 'خط فرمان (CLI)', link: '/fa/docs/marzban-cli' },
