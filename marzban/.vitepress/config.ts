@@ -41,6 +41,9 @@ export default defineConfig({
   description: 'Unified Proxy Management & Anti-Censorship Platform',
   base: BASE,
   cleanUrls: true,
+  head: [
+    ['link', { rel: 'icon', type: 'image/svg+xml', href: `${BASE}images/marzeta-logo.svg` }],
+  ],
   lang: 'en',
   locales: {
     en: { ...englishLang, link: '/en/' },
