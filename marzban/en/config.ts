@@ -61,10 +61,10 @@ export const config = {
 
   footer: {
     message: 'Released under AGPL-3.0 License.',
-    copyright: 'Copyright © 2023-present Gozargah',
+    copyright: 'Copyright © 2026 Marzeta',
   },
   editLink: {
-    pattern: 'https://github.com/gozargah/gozargah.github.io/edit/master/marzban/en/:path',
+    pattern: 'https://github.com/cfuser0x11/marzeta.github.io/edit/master/marzban/en/:path',
     text: 'Edit this page on GitHub',
   },
   notFound: {

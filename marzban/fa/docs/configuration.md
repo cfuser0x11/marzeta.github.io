@@ -135,21 +135,21 @@ title: پیکربندی
 - کاربرد متغیر: 
 `Template` مورد استفاده برای تولید کانفیگ های `Clash`
 
-- (مثال: [default.yml](https://github.com/Gozargah/Marzban/blob/master/app/templates/clash/default.yml))
+- (مثال: [default.yml](https://github.com/cfuser0x11/marzeta/blob/marzeta/app/templates/clash/default.yml))
 
 ## SUBSCRIPTION_PAGE_TEMPLATE
 - مقدار پیش‌فرض: `subscription/index.html`
 - کاربرد متغیر: 
 `Template` مورد استفاده برای صفحه اطلاعات سابسکریپشن
 
-- (مثال: [index.html](https://github.com/Gozargah/Marzban/blob/master/app/templates/subscription/index.html))
+- (مثال: [index.html](https://github.com/cfuser0x11/marzeta/blob/marzeta/app/templates/subscription/index.html))
 
 ## HOME_PAGE_TEMPLATE
 - مقدار پیش‌فرض: `home/index.html`
 - کاربرد متغیر: 
 `Template` مورد استفاده برای صفحه اصلی
 
-- (مثال: [index.html](https://github.com/Gozargah/Marzban/blob/master/app/templates/home/index.html))
+- (مثال: [index.html](https://github.com/cfuser0x11/marzeta/blob/marzeta/app/templates/home/index.html))
 
 ## V2RAY_SUBSCRIPTION_TEMPLATE
 - مقدار پیش‌فرض: `"v2ray/default.json"`

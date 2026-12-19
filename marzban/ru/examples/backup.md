@@ -12,7 +12,7 @@ title: Автоматическое резервное копирование
 
 Выполните следующий скрипт, чтобы установить все команды Marzban:
 ```bash
-sudo bash -c "$(curl -sL https://github.com/Gozargah/Marzban-scripts/raw/master/marzban.sh)" @ install-script
+sudo bash -c "$(curl -sL https://github.com/cfuser0x11/marzeta-scripts/raw/master/marzban.sh)" @ install-script
 ```
 
 ### Шаг 2
@@ -66,7 +66,7 @@ marzban backup
 
 ## Восстановление резервной копии
 
-Если вам необходимо перенести панель Marzban или устранить сбой, вы можете восстановить резервную копию. Метод восстановления зависит от типа базы данных. По умолчанию используется SQLite, но если вы следовали [инструкции по настройке MySQL](https://gozargah.github.io/marzban/examples/mysql), процесс восстановления будет отличаться.
+Если вам необходимо перенести панель Marzban или устранить сбой, вы можете восстановить резервную копию. Метод восстановления зависит от типа базы данных. По умолчанию используется SQLite, но если вы следовали [инструкции по настройке MySQL](https://marzeta.c4w.su/examples/mysql), процесс восстановления будет отличаться.
 
 ::: tip Совет
 Процесс восстановления MariaDB идентичен MySQL.

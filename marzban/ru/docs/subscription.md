@@ -174,7 +174,7 @@ https://{XRAY_SUBSCRIPTION_URL_PREFIX}/{XRAY_SUBSCRIPTION_PATH}/{JWT_TOKEN}/{CLI
 Получая в `accept_header` значение `"text/html"`, мы понимаем, что запрос к ссылке исходит от веб браузера,
 предоставляя ему на выходе рендер шаблона по умолчанию (или заданного Вами, кастомного шаблона) в виде html файла.
 
-href="https://github.com/Gozargah/Marzban/blob/master/app/templates/subscription/index.html"
+href="https://github.com/cfuser0x11/marzeta/blob/marzeta/app/templates/subscription/index.html"
 
 
 Для применения собственного шаблона, Вам необходимо использовать 2 перменные в файле `.env`:
@@ -293,7 +293,7 @@ subscription-userinfo: upload=0; download=4460105213; total=2147483648; expire=1
 Содержащий в каждом элементе массива полностью валидный json хоста, на основе базового или заданного Вами шаблона
 
 
-  href="https://github.com/Gozargah/Marzban/blob/dev/app/templates/v2ray/default.json
+  href="https://github.com/cfuser0x11/marzeta/blob/marzeta/app/templates/v2ray/default.json
 
 
 Согласно утвержденного стандарта конфигурации json
@@ -370,7 +370,7 @@ subscription-userinfo: upload=0; download=4460105213; total=2147483648; expire=1
 При запросе к ссылке через клиент на базе Sing-box, или с испольованием ключа `/sing-box`, пользователь получит валидный json, построенный на шаблоне
 
 
-`https://github.com/Gozargah/Marzban/blob/master/app/templates/singbox/default.json`
+`https://github.com/cfuser0x11/marzeta/blob/marzeta/app/templates/singbox/default.json`
 
 
 Для применения собственного шаблона, Вам необходимо использовать 2 перменные в файле `.env`:

@@ -43,7 +43,7 @@ In the example above, we used Cloudflare’s `DNS`. Different types of `DNS` and
 
 The `Inbounds` section in the `Xray-core` defines how the proxy service handles incoming connections. Each `Inbound` specifies a listener that receives connections on a designated port and applies specific protocols or rules to manage them.
 
-The inbounds specified in the `Core Settings` define the proxies for in Marzban. The incoming connections are managed based on this section. A list of practical inbounds can be found in this document: [Xray Inbounds](https://gozargah.github.io/marzban/en/docs/xray-inbounds).
+The inbounds specified in the `Core Settings` define the proxies for in Marzban. The incoming connections are managed based on this section. A list of practical inbounds can be found in this document: [Xray Inbounds](https://marzeta.c4w.su/en/docs/xray-inbounds).
 
 - Next, we'll analyze the different sections of an inbound.
 

@@ -135,7 +135,7 @@ The directory for template files.
 
 The template used to generate Clash configurations.
 
-(Example: [default.yml](https://github.com/Gozargah/Marzban/blob/master/app/templates/clash/default.yml))
+(Example: [default.yml](https://github.com/cfuser0x11/marzeta/blob/marzeta/app/templates/clash/default.yml))
 
 
 ## SUBSCRIPTION_PAGE_TEMPLATE
@@ -143,7 +143,7 @@ The template used to generate Clash configurations.
 
 The template used for the subscription information page.
 
-(Example: [index.html](https://github.com/Gozargah/Marzban/blob/master/app/templates/subscription/index.html))
+(Example: [index.html](https://github.com/cfuser0x11/marzeta/blob/marzeta/app/templates/subscription/index.html))
 
 
 ## HOME_PAGE_TEMPLATE
@@ -151,7 +151,7 @@ The template used for the subscription information page.
 
 The template used for the home page.
 
-(Example: [index.html](https://github.com/Gozargah/Marzban/blob/master/app/templates/home/index.html))
+(Example: [index.html](https://github.com/cfuser0x11/marzeta/blob/marzeta/app/templates/home/index.html))
 
 
 ## SUB_PROFILE_TITLE

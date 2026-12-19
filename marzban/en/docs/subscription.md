@@ -9,7 +9,7 @@ Using this tutorial, you can enable subscription links in Marzban. The subscript
 
 ## Enabling Subscription Link
 
-`1` To enable the subscription link, first, you need to follow this tutorial [How to generate SSL](https://gozargah.github.io/marzban/examples/issue-ssl-certificate) to generate an SSL certificate for your domain. Then, follow the instructions on this tutorial [Activating SSL in Marzban](https://gozargah.github.io/marzban/examples/marzban-ssl) to activate SSL in Marzban so that your Marzban dashboard and subscription link will be accessible via `https` which provides encrypted data transfer for enhanced security.
+`1` To enable the subscription link, first, you need to follow this tutorial [How to generate SSL](https://marzeta.c4w.su/examples/issue-ssl-certificate) to generate an SSL certificate for your domain. Then, follow the instructions on this tutorial [Activating SSL in Marzban](https://marzeta.c4w.su/examples/marzban-ssl) to activate SSL in Marzban so that your Marzban dashboard and subscription link will be accessible via `https` which provides encrypted data transfer for enhanced security.
 
 `2` If you do not intend to separate the domain for panel and the subscription link, activating SSL will automatically enable the subscription link. However, if you want to have separate domains for each, you need to obtain a Multi SSL certificate so that the certificate works for both your domains. Also, you need to uncomment the following code in the `.env` by removing the initial #, then specify your desired subdomain for the subscription link.
 
@@ -30,7 +30,7 @@ marzban restart
 Now, your subscription link is activated, and after creating a user in Marzban panel or Telegram bot, you can use it.
 
 ::: tip  Tip 
-Some of the subscription link variables are explained in the [Configuration](https://gozargah.github.io/marzban/en/docs/configuration) tutorial. Refer to the configuration tutorial to read their descriptions.
+Some of the subscription link variables are explained in the [Configuration](https://marzeta.c4w.su/en/docs/configuration) tutorial. Refer to the configuration tutorial to read their descriptions.
 :::
 
 ## Subscription Page

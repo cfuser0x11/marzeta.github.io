@@ -66,7 +66,7 @@ export const config: DefaultTheme.Config = {
     copyright: 'توسعه داده شده در کارگروه گذرگاه',
   },
   editLink: {
-    pattern: 'https://github.com/gozargah/gozargah.github.io/edit/master/marzban/:path',
+    pattern: 'https://github.com/cfuser0x11/marzeta.github.io/edit/master/marzban/:path',
     text: 'ویرایش این صفحه در گیت‌هاب',
   },
   outlineTitle: 'محتوا صفحه',

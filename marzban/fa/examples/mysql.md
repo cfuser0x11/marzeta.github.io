@@ -23,7 +23,7 @@ MySQL در نسخه `v0.3.2` و بالاتر پشتیبانی می‌شود.
 - اگر هنوز مرزبان را نصب نکرده‌اید، با دستور زیر می‌توانید مرزبان را از ابتدا با دیتابیس `MySQL` راه‌اندازی کنید.
 
 ```bash
-sudo bash -c "$(curl -sL https://github.com/Gozargah/Marzban-scripts/raw/master/marzban.sh)" @ install --database mysql
+sudo bash -c "$(curl -sL https://github.com/cfuser0x11/marzeta-scripts/raw/master/marzban.sh)" @ install --database mysql
 ```
 
 ::: tip نکته
@@ -195,7 +195,7 @@ marzban down && marzban up
 :::
 
 ::: tip نکته
-اگر از [اسکریپت بک‌آپ](https://gozargah.github.io/marzban/fa/examples/backup) استفاده می‌کنید، لازم هست پس مهاجرت به `MySQL` اسکریپت بک‌آپ را مجدد اجرا کنید، در غیر این صورت بک‌آپ دیتابیس `MySQL` را در فایل بک‌آپ نخواهید داشت.
+اگر از [اسکریپت بک‌آپ](https://marzeta.c4w.su/fa/examples/backup) استفاده می‌کنید، لازم هست پس مهاجرت به `MySQL` اسکریپت بک‌آپ را مجدد اجرا کنید، در غیر این صورت بک‌آپ دیتابیس `MySQL` را در فایل بک‌آپ نخواهید داشت.
 :::
 
 ## تغییر رمز phpMyAdmin
@@ -213,7 +213,7 @@ marzban down && marzban up
 `6` پس از انجام مراحل بالا رمز جدید را در فایل `env` در دو متغیر مربوط به دیتابیس `MySQL` جایگزین کنین و بعد حتما مرزبان را ری‌استارت کنید.
 
 ::: tip نکته
-اگر از [اسکریپت بک‌آپ](https://gozargah.github.io/marzban/fa/examples/backup) استفاده می‌کنید بعد از تغییر رمز دیتابیس `MySQL` لازم هست که اسکریپت رو مجدد اجرا کنید در غیر این صورت فرایند بکاپ گرفتن به علت تغییر رمز انجام نخواهد شد.
+اگر از [اسکریپت بک‌آپ](https://marzeta.c4w.su/fa/examples/backup) استفاده می‌کنید بعد از تغییر رمز دیتابیس `MySQL` لازم هست که اسکریپت رو مجدد اجرا کنید در غیر این صورت فرایند بکاپ گرفتن به علت تغییر رمز انجام نخواهد شد.
 :::
 
 ::: tip نکته

@@ -10,15 +10,15 @@ Marzban Node allows you to distribute traffic load among different servers and e
 
 - Install Marzban-node on your server using this command.
 ```bash
-sudo bash -c "$(curl -sL https://github.com/Gozargah/Marzban-scripts/raw/master/marzban-node.sh)" @ install
+sudo bash -c "$(curl -sL https://github.com/cfuser0x11/marzeta-scripts/raw/master/marzban-node.sh)" @ install
 ```
 - Install Marzban-node on your server using this command with custom name.
 ```bash
-sudo bash -c "$(curl -sL https://github.com/Gozargah/Marzban-scripts/raw/master/marzban-node.sh)" @ install --name marzban-node2
+sudo bash -c "$(curl -sL https://github.com/cfuser0x11/marzeta-scripts/raw/master/marzban-node.sh)" @ install --name marzban-node2
 ```
 - Or you can only install this script (marzban-node command) on your server by using this command.
 ```bash
-sudo bash -c "$(curl -sL https://github.com/Gozargah/Marzban-scripts/raw/master/marzban-node.sh)" @ install-script
+sudo bash -c "$(curl -sL https://github.com/cfuser0x11/marzeta-scripts/raw/master/marzban-node.sh)" @ install-script
 ```
 ::: tip Tip
 - Use the following command to view all Marzban-node commands.
@@ -28,7 +28,7 @@ marzban-node help
 :::
 
 ::: tip Tip
-Marzban-node commands are thoroughly explained in [Marzban Script](https://gozargah.github.io/marzban/en/docs/marzban-script) document.
+Marzban-node commands are thoroughly explained in [Marzban Script](https://marzeta.c4w.su/en/docs/marzban-script) document.
 :::
 
 ## Manual Installation (Advanced)
@@ -45,7 +45,7 @@ curl -fsSL https://get.docker.com | sh
 
 - Clone the repository and then create a folder for it.
 ```bash
-git clone https://github.com/Gozargah/Marzban-node
+git clone https://github.com/cfuser0x11/marzeta-node
 mkdir /var/lib/marzban-node 
 ```
 
@@ -164,7 +164,7 @@ In both configuration options, you can modify port settings used in sample `dock
 
 ### First Method: Using Host Network
 
-In this case, you can use all available ports in your environment. Note that in this scenario, all ports used by Xray-Core of the panels will be listened on by the node server. This means that if there is a duplicate port in the Xray core pf the panels, there may be disruptions in node connections or configurations. To avoid this issue, you can configure your settings as needed using [All on one port](https://gozargah.github.io/marzban/en/examples/all-on-one-port) tutorial, or simply follow the second method.
+In this case, you can use all available ports in your environment. Note that in this scenario, all ports used by Xray-Core of the panels will be listened on by the node server. This means that if there is a duplicate port in the Xray core pf the panels, there may be disruptions in node connections or configurations. To avoid this issue, you can configure your settings as needed using [All on one port](https://marzeta.c4w.su/en/examples/all-on-one-port) tutorial, or simply follow the second method.
 
  - Use the following example to add two node services to the `docker-compose.yml` file.
 
@@ -313,7 +313,7 @@ docker compose logs -f
 :::
 
 ::: tip Tip Two
-If Marzban Node is not running the latest version of Xray and you wish to manually upgrade or downgrade it for any reason, you can do this by following the tutorial on [Changing Xray Core Version](https://gozargah.github.io/marzban/en/examples/change-xray-version).
+If Marzban Node is not running the latest version of Xray and you wish to manually upgrade or downgrade it for any reason, you can do this by following the tutorial on [Changing Xray Core Version](https://marzeta.c4w.su/en/examples/change-xray-version).
 :::
 
 ::: tip Tip Three

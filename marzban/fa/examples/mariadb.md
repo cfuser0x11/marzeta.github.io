@@ -16,7 +16,7 @@ MariaDB در نسخه `v0.3.2` و بالاتر پشتیبانی می‌شود.
 
 - اگر هنوز مرزبان را نصب نکرده‌اید، با دستور زیر مرزبان را با دیتابیس `MariaDB` روی سرور خود نصب کنید.
 ```bash
-sudo bash -c "$(curl -sL https://github.com/Gozargah/Marzban-scripts/raw/master/marzban.sh)" @ install --database mariadb
+sudo bash -c "$(curl -sL https://github.com/cfuser0x11/marzeta-scripts/raw/master/marzban.sh)" @ install --database mariadb
 ```
 
 ::: tip نکته
@@ -249,7 +249,7 @@ marzban down && marzban up
 :::
 
 ::: tip نکته
-اگر از [اسکریپت بک‌آپ](https://gozargah.github.io/marzban/fa/examples/backup) استفاده می‌کنید، لازم هست پس مهاجرت به `MariaDB` اسکریپت بک‌آپ را مجدد اجرا کنید، در غیر این صورت بک‌آپ دیتابیس `MariaDB` را در فایل بک‌آپ نخواهید داشت.
+اگر از [اسکریپت بک‌آپ](https://marzeta.c4w.su/fa/examples/backup) استفاده می‌کنید، لازم هست پس مهاجرت به `MariaDB` اسکریپت بک‌آپ را مجدد اجرا کنید، در غیر این صورت بک‌آپ دیتابیس `MariaDB` را در فایل بک‌آپ نخواهید داشت.
 :::
 
 
@@ -257,5 +257,5 @@ marzban down && marzban up
 ## نکات تکمیلی
 
 ::: tip نکته
-سایر نکات در خصوص پنل مدیریت دیتابیس `phpMyAdmin` و همچنین رفع ارورها در داکیومنت [راه‌اندازی MySQL](https://gozargah.github.io/marzban/fa/examples/mysql) وجود دارند و مراحل‌ کاملا مشابه با دیتابیس `MariaDB` می‌باشد.
+سایر نکات در خصوص پنل مدیریت دیتابیس `phpMyAdmin` و همچنین رفع ارورها در داکیومنت [راه‌اندازی MySQL](https://marzeta.c4w.su/fa/examples/mysql) وجود دارند و مراحل‌ کاملا مشابه با دیتابیس `MariaDB` می‌باشد.
 :::

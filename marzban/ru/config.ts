@@ -60,10 +60,10 @@ export const config = {
 
   footer: {
     message: 'Распространяется под лицензией AGPL-3.0.',
-    copyright: 'Авторское право © 2023-настоящее время Gozargah',
+    copyright: 'Авторское право © 2026 Marzeta',
   },
   editLink: {
-    pattern: 'https://github.com/gozargah/gozargah.github.io/edit/master/marzban/ru/:path',
+    pattern: 'https://github.com/cfuser0x11/marzeta.github.io/edit/master/marzban/ru/:path',
     text: 'Отредактировать эту страницу на GitHub',
   },
   notFound: {

@@ -16,7 +16,7 @@ By running the quick installation command:
 First, execute the following command.
 
 ```bash
-sudo bash -c "$(curl -sL https://github.com/Gozargah/Marzban-scripts/raw/master/marzban.sh)" @ install
+sudo bash -c "$(curl -sL https://github.com/cfuser0x11/marzeta-scripts/raw/master/marzban.sh)" @ install
 ```
 
 ::: tip After Installation
@@ -92,8 +92,8 @@ deactivate
 :::
 
 ```bash
-git clone https://github.com/Gozargah/Marzban.git
-cd Marzban
+git clone https://github.com/cfuser0x11/marzeta.git
+cd marzeta
 python3 -m pip install -r requirements.txt
 ```
 

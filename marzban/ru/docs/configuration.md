@@ -132,7 +132,7 @@ URL прокси для запуска Telegram-бота (если сервер�
 
 Значение по умолчанию: `clash/default.yml`
 
-Пример: [default.yml](https://github.com/Gozargah/Marzban/blob/master/app/templates/clash/default.yml))
+Пример: [default.yml](https://github.com/cfuser0x11/marzeta/blob/marzeta/app/templates/clash/default.yml))
 
 
 ### SUBSCRIPTION_PAGE_TEMPLATE
@@ -140,7 +140,7 @@ URL прокси для запуска Telegram-бота (если сервер�
 Шаблон страницы подписки
 Значение по умолчанию: `subscription/index.html`
 
-(Пример: [index.html](https://github.com/Gozargah/Marzban/blob/master/app/templates/subscription/index.html))
+(Пример: [index.html](https://github.com/cfuser0x11/marzeta/blob/marzeta/app/templates/subscription/index.html))
 
 ### HOME_PAGE_TEMPLATE
 
@@ -148,14 +148,14 @@ URL прокси для запуска Telegram-бота (если сервер�
 
 Значение по умолчанию: `home/index.html`
 
-(Пример: [index.html](https://github.com/Gozargah/Marzban/blob/master/app/templates/home/index.html))
+(Пример: [index.html](https://github.com/cfuser0x11/marzeta/blob/marzeta/app/templates/home/index.html))
 
 ### SINGBOX_SUBSCRIPTION_TEMPLATE
 
 Шаблон конфига Sing-Box
 Значение по умолчанию: `singbox/default.json`
 
-[singbox/default.json](https://github.com/Gozargah/Marzban/blob/master/app/templates/singbox/default.json)
+[singbox/default.json](https://github.com/cfuser0x11/marzeta/blob/marzeta/app/templates/singbox/default.json)
 
 ### SINGBOX_MUX_CONFIGURATION
 
@@ -163,7 +163,7 @@ URL прокси для запуска Telegram-бота (если сервер�
 
 Значение по умолчанию: `singbox/mux_config.json`
 
-[singbox/mux_config.json](https://github.com/Gozargah/Marzban/blob/master/app/templates/singbox/mux_config.json)
+[singbox/mux_config.json](https://github.com/cfuser0x11/marzeta/blob/marzeta/app/templates/singbox/mux_config.json)
 
 ## Настройки Подписки
 

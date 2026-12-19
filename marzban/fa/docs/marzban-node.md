@@ -12,15 +12,15 @@ title: مرزبان نود
 
 - با دستور زیر مرزبان نود را روی سرور خود نصب کنید.
 ```bash
-sudo bash -c "$(curl -sL https://github.com/Gozargah/Marzban-scripts/raw/master/marzban-node.sh)" @ install
+sudo bash -c "$(curl -sL https://github.com/cfuser0x11/marzeta-scripts/raw/master/marzban-node.sh)" @ install
 ```
 - با دستور زیر مرزبان نود را با اسم دلخواه خودتان روی سرور نصب کنید.
 ```bash
-sudo bash -c "$(curl -sL https://github.com/Gozargah/Marzban-scripts/raw/master/marzban-node.sh)" @ install --name marzban-node2
+sudo bash -c "$(curl -sL https://github.com/cfuser0x11/marzeta-scripts/raw/master/marzban-node.sh)" @ install --name marzban-node2
 ```
 - با دستور زیر فقط اسکریپت را نصب کنید تا کامندهای مرزبان نود را داشته باشید.
 ```bash
-sudo bash -c "$(curl -sL https://github.com/Gozargah/Marzban-scripts/raw/master/marzban-node.sh)" @ install-script
+sudo bash -c "$(curl -sL https://github.com/cfuser0x11/marzeta-scripts/raw/master/marzban-node.sh)" @ install-script
 ```
 ::: tip نکته
 - برای دیدن همه کامندهای مرزبان نود از کامند زیر استفاده کنید.
@@ -30,7 +30,7 @@ marzban-node help
 :::
 
 ::: tip نکته
-توضیحات کامندهای مرزبان نود در داکیومنت [اسکریپت مرزبان](https://gozargah.github.io/marzban/fa/docs/marzban-script) وجود دارند.
+توضیحات کامندهای مرزبان نود در داکیومنت [اسکریپت مرزبان](https://marzeta.c4w.su/fa/docs/marzban-script) وجود دارند.
 :::
 
 ## نصب دستی (پیشرفته)
@@ -47,7 +47,7 @@ curl -fsSL https://get.docker.com | sh
 
 - مرزبان نود را کلون کرده و سپس فولدر آن را ایجاد کنید.
 ```bash
-git clone https://github.com/Gozargah/Marzban-node
+git clone https://github.com/cfuser0x11/marzeta-node
 mkdir /var/lib/marzban-node 
 ```
 
@@ -164,7 +164,7 @@ docker compose up -d
 
 ### حالت اول: با استفاده از Host Network
 
-در این حالت شما در اینباندهای خود امکان استفاده از تمامی پورت‌های در دسترس را دارید. توجه داشته باشید که در این حالت تمامی پورت‌های استفاده شده در Xray-Core پنل‌ها، در سرور نود Listen خواهند شد. این بدین معناست که در صورت وجود پورت تکراری در هسته‌ی Xray پنل‌ها، امکان اختلال در اتصال نود و یا کانفیگ‌ها وجود دارد. برای مواجه نشدن با این مشکل می‌توانید در صورت لزوم کانفیگ‌های خود را [تک‌پورت](https://gozargah.github.io/marzban/examples/all-on-one-port#یک-پورت-برای-همه) کنید، و یا از حالت دوم اقدام نمایید.
+در این حالت شما در اینباندهای خود امکان استفاده از تمامی پورت‌های در دسترس را دارید. توجه داشته باشید که در این حالت تمامی پورت‌های استفاده شده در Xray-Core پنل‌ها، در سرور نود Listen خواهند شد. این بدین معناست که در صورت وجود پورت تکراری در هسته‌ی Xray پنل‌ها، امکان اختلال در اتصال نود و یا کانفیگ‌ها وجود دارد. برای مواجه نشدن با این مشکل می‌توانید در صورت لزوم کانفیگ‌های خود را [تک‌پورت](https://marzeta.c4w.su/examples/all-on-one-port#یک-پورت-برای-همه) کنید، و یا از حالت دوم اقدام نمایید.
 
  - از نمونه زیر برای اضافه کردن دو سرویس نود به فایل `docker-compose.yml` استفاده کنید. 
 
@@ -285,7 +285,7 @@ services:
 | `Inbound Ports` | 2053 <br> 2054 | 2096 <br> 2097 |
 
 ::: tip نکته 
-اگر در سرور نود قصد استفاده از وارپ دارید و فایل `docker-compose.yml` را با حالت `Port Mapping` پیکربندی کرده‌اید، می‌بایست وارپ را [با هسته `Xray`](https://gozargah.github.io/marzban/examples/warp#قدم-سوم-فعالسازی-warp-روی-مرزبان) فعال کنید. در صورت استفاده از هسته `Wireguard` وارپ در سرور نود کار نخواهد کرد.
+اگر در سرور نود قصد استفاده از وارپ دارید و فایل `docker-compose.yml` را با حالت `Port Mapping` پیکربندی کرده‌اید، می‌بایست وارپ را [با هسته `Xray`](https://marzeta.c4w.su/examples/warp#قدم-سوم-فعالسازی-warp-روی-مرزبان) فعال کنید. در صورت استفاده از هسته `Wireguard` وارپ در سرور نود کار نخواهد کرد.
 :::
 
 ## آپدیت مرزبان نود
