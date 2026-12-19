@@ -26,6 +26,8 @@ jobs:
       - name: Build
         run: npm run marzban:build
       - uses: actions/configure-pages@v5
+        with:
+          enablement: true
       - uses: actions/upload-pages-artifact@v3
         with:
           path: marzban/.vitepress/dist
